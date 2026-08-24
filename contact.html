@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get in touch with Sadanand Ukey — available for senior IC and lead design roles from September 2025." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Contact — Sadanand Ukey" />
+  <meta property="og:description" content="Reach out for work enquiries, speaking invitations, or just to say hello." />
+  <link rel="canonical" href="https://SadanandUkey.design/contact.html" />
+  <title>Contact — Sadanand Ukey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="wordmark" aria-label="Sadanand Ukey — home">Sadanand<em>Ukey</em></a>
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="work.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="page-intro" aria-labelledby="contact-heading">
+      <div class="container">
+        <p class="eyebrow" aria-hidden="true">Let's talk</p>
+        <h1 id="contact-heading">Contact</h1>
+        <p class="page-lede">All enquiries welcome.
+          All fields marked required must be completed before submission.. 
+        </p>
+      </div>
+    </section>
+
+    <section aria-labelledby="form-section-heading">
+      <div class="container contact-grid">
+
+        <!-- CONTACT FORM -->
+        <div class="form-wrap">
+          <h2 id="form-section-heading">Send a message</h2>
+
+          <!--
+            WCAG compliance notes:
+            · Each input has an associated <label> via for/id
+            · required fields marked with aria-required="true" and visible asterisk
+            · Error messages use aria-live="polite" and aria-describedby
+            · fieldset + legend groups the radio group
+            · autocomplete attributes help users with cognitive disabilities
+            · Tab order follows document order (no tabindex juggling needed)
+          -->
+          <form
+            id="contact-form"
+            method="POST"
+            action="/submit"
+            novalidate
+            aria-label="Contact form"
+          >
+            <!-- Status announcer for screen readers -->
+            <div
+              id="form-status"
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+              class="sr-only"
+            ></div>
+
+            <!-- Name -->
+            <div class="field-group">
+              <label for="full-name">
+                Full name
+                <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="full-name"
+                name="full-name"
+                autocomplete="name"
+                required
+                aria-required="true"
+                aria-describedby="full-name-error"
+                placeholder="Type your name here..."
+              />
+              <p
+                id="full-name-error"
+                class="field-error"
+                role="alert"
+                aria-live="assertive"
+                hidden
+              >
+                Please enter your full name.
+              </p>
+            </div>
+
+            <!-- Email -->
+            <div class="field-group">
+              <label for="email">
+                Email address
+                <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+                aria-required="true"
+                aria-describedby="email-hint email-error"
+                placeholder="Enter your E-mail Address here..."
+              />
+              <p id="email-hint" class="field-hint">
+                I'll reply within 48 hours.
+              </p>
+              <p
+                id="email-error"
+                class="field-error"
+                role="alert"
+                aria-live="assertive"
+                hidden
+              >
+                Please enter a valid email address.
+              </p>
+            </div>
+
+            <!-- Enquiry type (radio group) -->
+            <fieldset>
+              <legend>
+                Enquiry type
+                <span class="required-mark" aria-hidden="true">*</span>
+              </legend>
+              <div class="radio-group" role="group" aria-required="true">
+                <label class="radio-label">
+                  <input type="radio" name="enquiry-type" value="role" required />
+                  <span>Job opportunity</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="enquiry-type" value="consulting" />
+                  <span>Consulting project</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="enquiry-type" value="speaking" />
+                  <span>Speaking invitation</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="enquiry-type" value="other" />
+                  <span>Something else</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- Message -->
+            <div class="field-group">
+              <label for="message">
+                Message
+                <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                required
+                aria-required="true"
+                aria-describedby="message-hint message-error"
+                placeholder="Tell me what you're working on…"
+              ></textarea>
+              <p id="message-hint" class="field-hint">
+                The more context you can give, the better.
+              </p>
+              <p
+                id="message-error"
+                class="field-error"
+                role="alert"
+                aria-live="assertive"
+                hidden
+              >
+                Please write a message.
+              </p>
+            </div>
+
+            <!-- Honeypot (anti-spam, hidden from all users) -->
+            <div class="visually-hidden" aria-hidden="true">
+              <label for="hp-field">Leave this blank</label>
+              <input type="text" id="hp-field" name="hp-field" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <!-- Required field note -->
+            <p class="required-note">
+              <span aria-hidden="true">*</span> Required fields
+            </p>
+
+            <button type="submit" class="btn btn-primary">
+              Send message
+            </button>
+          </form>
+        </div>
+
+        <!-- ASIDE: direct contact info -->
+        <aside class="contact-aside" aria-labelledby="direct-heading">
+          <h2 id="direct-heading">Direct contact</h2>
+          <address>
+            <p>
+              <a href="mailto:hello@SadanandUkey.design" aria-label="Email Sadanand at hello at SadanandUkey dot design">
+                ukeysn@rknec.edu
+              </a>
+            </p>
+          </address>
+          <p class="aside-note">Response time: within 48 hours on working days.</p>
+
+          <h3>Elsewhere</h3>
+          <nav aria-label="Social media profiles">
+            <ul role="list" class="contact-socials">
+              <li>
+                <a href="https://www.linkedin.com/in/sadanand-nandkishor-ukey/" rel="noopener noreferrer" target="_blank"
+                   aria-label="Connect on LinkedIn (opens in new tab)">
+                  LinkedIn
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/SadanandUkey" rel="noopener noreferrer" target="_blank"
+                   aria-label="View code on GitHub (opens in new tab)">
+                  GitHub
+                </a>
+              </li>
+              <li>
+                <a href="https://twitter.com/SadanandUkey" rel="noopener noreferrer" target="_blank"
+                   aria-label="Follow on Twitter (opens in new tab)">
+                  Twitter / X
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <h3>Currently Unavailable</h3>
+          <p>
+            <strong>From 2027</strong> (IST time zones).
+          </p>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <time datetime="2026">2026</time> Sadanand Ukey.</p>
+      <nav aria-label="Social links">
+        <ul role="list" class="social-links">
+          <li><a href="https://github.com/SadanandUkey" rel="noopener noreferrer" target="_blank" aria-label="GitHub (opens in new tab)">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/sadanand-nandkishor-ukey/" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn (opens in new tab)">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="nav.js" defer></script>
+  <script src="form.js" defer></script>
+</body>
+</html>

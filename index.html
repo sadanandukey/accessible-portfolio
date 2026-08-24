@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ═══════════════════════════════════════════════════════════
+       SEO & Open Graph Meta Tags
+  ════════════════════════════════════════════════════════════════ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sadanand Ukey — Full-stack designer and engineer building thoughtful digital products. Specialising in accessible interfaces and systems design." />
+  <meta name="keywords" content="Sadanand Ukey, UX designer, full-stack engineer, accessible design, portfolio" />
+  <meta name="author" content="Sadanand Ukey" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0d0d0d" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://SadanandUkey.design/" />
+  <meta property="og:title" content="Sadanand Ukey — Designer & Engineer" />
+  <meta property="og:description" content="Full-stack designer building thoughtful, accessible digital products." />
+  <meta property="og:image" content="https://SadanandUkey.design/og-image.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@SadanandUkey" />
+  <meta name="twitter:title" content="Sadanand Ukey — Designer & Engineer" />
+  <meta name="twitter:description" content="Full-stack designer building thoughtful, accessible digital products." />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://SadanandUkey.design/" />
+
+  <!-- Structured Data / JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sadanand Ukey",
+    "jobTitle": "Designer & Engineer",
+    "url": "https://SadanandUkey.design",
+    "sameAs": [
+      "https://github.com/SadanandUkey",
+      "https://linkedin.com/in/SadanandUkey"
+    ],
+    "knowsAbout": ["UX Design", "Frontend Engineering", "Accessibility", "Design Systems"]
+  }
+  </script>
+
+  <title>Sadanand Ukey — Designer & Engineer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Skip link & global styles shared across all pages -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ── SKIP NAVIGATION (WCAG 2.4.1) ─────────────────────────────── -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ── HEADER / SITE NAV ─────────────────────────────────────────── -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="wordmark" aria-label="Sadanand Ukey — home">
+        Sadanand<em>Ukey</em>
+      </a>
+
+      <!-- Mobile toggle -->
+      <button
+        class="nav-toggle"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+      >
+        <span class="burger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="work.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ── MAIN CONTENT ──────────────────────────────────────────────── -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- ── HERO SECTION ──────────────────────────────────────────── -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <p class="eyebrow" aria-hidden="true">Designer · Developer · Engineer</p>
+        <h1 id="hero-heading">
+          I build things<br />
+          <em>people can use.</em>
+        </h1>
+        <p class="hero-body">
+I am a Biomedical Engineering student with a foundation in electronics, microcontrollers, physiological sensing and accessible digital systems. My work focuses on patient monitoring, healthcare IoT and practical biomedical applications.
+        </p>
+        <div class="hero-actions">
+          <a href="work.html" class="btn btn-primary">View selected work</a>
+          <a href="contact.html" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+
+      <!-- Decorative ruled line, hidden from AT -->
+      <div class="hero-rule" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <!-- ── SELECTED WORK ──────────────────────────────────────────── -->
+    <section class="section-work" aria-labelledby="work-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="work-heading">Selected work</h2>
+          <a href="work.html" class="text-link" aria-label="View all projects">All projects →</a>
+        </header>
+
+        <!-- Project cards -->
+        <ol class="project-grid" role="list" aria-label="Featured projects">
+
+          <li class="project-card" aria-labelledby="proj1-title">
+            <article>
+              <figure class="project-thumb" aria-hidden="true">
+                <div class="thumb-placeholder" data-index="01" style="--hue:210"></div>
+              </figure>
+              <div class="project-meta">
+                <p class="project-tag">Design system</p>
+                <h3 id="proj1-title" class="project-title">
+                  <a href="work.html#lg">Life Guard on Wheels</a>
+                </h3>
+                <p class="project-desc">
+Integrated wireless transmission and visualization through Blynk Cloud for remote health monitoring.
+                </p>
+              </div>
+            </article>
+          </li>
+
+          <li class="project-card" aria-labelledby="proj2-title">
+            <article>
+              <figure class="project-thumb" aria-hidden="true">
+                <div class="thumb-placeholder" data-index="02" style="--hue:160"></div>
+              </figure>
+              <div class="project-meta">
+                <p class="project-tag">Product design</p>
+                <h3 id="proj2-title" class="project-title">
+                  <a href="work.html#spmd">Smart Patient Monitoring Dashboard</a>
+                </h3>
+                <p class="project-desc">
+                Created Python-based dashboard for monitor patient vitals such as SpO2, heart rate and temperature from IoT devices.
+                </p>
+              </div>
+            </article>
+          </li>
+
+          <li class="project-card" aria-labelledby="proj3-title">
+            <article>
+              <figure class="project-thumb" aria-hidden="true">
+                <div class="thumb-placeholder" data-index="03" style="--hue:30"></div>
+              </figure>
+              <div class="project-meta">
+                <p class="project-tag">Design model</p>
+                <h3 id="proj3-title" class="project-title">
+                  <a href="work.html#bpms">Blood Pressure Monitoring System</a>
+                </h3>
+                <p class="project-desc">
+                  Focused on remote monitoring architecture and data logging for connected biomedical applications.
+                </p>
+              </div>
+            </article>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ── ABOUT STRIP ────────────────────────────────────────────── -->
+    <section class="section-about" aria-labelledby="about-strip-heading">
+      <div class="container about-strip">
+        <div class="about-text">
+          <h2 id="about-strip-heading">A bit about me</h2>
+          <p>
+            Sadanand Nandkishor Ukey having the Certificate of  Electronics and Telecommunication Engineering by Maharashtra State Board of Technical Education
+          </p>
+          <a href="about.html" class="btn btn-ghost">Read more</a>
+        </div>
+        <aside class="about-facts" aria-label="Quick facts">
+          <dl>
+            <div class="fact">
+              <dt>Location</dt>
+              <dd>Nagpur, Maharashtra, India</dd>
+            </div>
+            <div class="fact">
+              <dt>Available</dt>
+              <dd>“Open to opportunities”</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ───────────────────────────────────────────── -->
+    <section class="section-testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <h2 id="testimonials-heading" class="sr-only">What people say</h2>
+
+        <figure class="testimonial" role="figure" aria-label="Testimonial from Lena Schmidt">
+          <blockquote cite="https://linkedin.com/in/lena-schmidt">
+            <p>
+              “Sadanand combines strong technical understanding with hands-on embedded and IoT project experience.”
+            </p>
+          </blockquote>
+          <figcaption>
+            <strong>I enjoy building practical solutions that combine hardware, software, and real-world impact.</strong>
+            <span class="figcap-role">My focus is on biomedical technology, automation, and practical engineering projects.</span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── SITE FOOTER ───────────────────────────────────────────────── -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <time datetime="2026">2026</time> Sadanand Ukey. Digital Portfolio/Footprint.
+      </p>
+      <nav aria-label="Social links">
+        <ul role="list" class="social-links">
+          <li><a href="https://github.com/SadanandUkey" rel="noopener noreferrer" target="_blank" aria-label="Sadanand Ukey on GitHub (opens in new tab)">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/sadanand-nandkishor-ukey/" rel="noopener noreferrer" target="_blank" aria-label="Sadanand Ukey on LinkedIn (opens in new tab)">LinkedIn</a></li>
+          <li><a href="https://twitter.com/SadanandUkey" rel="noopener noreferrer" target="_blank" aria-label="Sadanand Ukey on Twitter (opens in new tab)">Twitter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="nav.js" defer></script>
+</body>
+</html>
